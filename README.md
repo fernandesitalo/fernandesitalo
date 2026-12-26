@@ -1,6 +1,6 @@
 # Ítalo Fernandes Gonçalves
 
-Software Engineer at Uber Brazil. I hold an M.Sc. in Computer Science from the University of Campinas (UNICAMP) and a B.Sc. in Computer Science from PUC Goiás.
+Software Engineer. I hold an M.Sc. in Computer Science from the University of Campinas (UNICAMP) and a B.Sc. in Computer Science from PUC Goiás.
 
 My background combines a strong foundation in algorithms with research in combinatorial optimization and vehicle routing.
 
