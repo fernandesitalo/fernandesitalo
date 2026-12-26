@@ -16,11 +16,11 @@ My background combines a strong foundation in algorithms with research in combin
 | --- | --- |
 | [Competitive-Programming](https://github.com/fernandesitalo/Competitive-Programming) | Solutions to online judge problems and a personal notebook of algorithms and data structures, mainly in C++. |
 | [Metaheuristics](https://github.com/fernandesitalo/Metaheuristics) | Metaheuristic implementations from research and undergraduate thesis work, including BRKGA, simulated annealing, and a Gurobi model for a cable-trench problem. |
-| [EVRP-CAPACITED](https://github.com/fernandesitalo/EVRP-CAPACITED) | Capacitated electric vehicle routing with time windows: a tabu search in Java and a mixed-integer model in Python with Gurobi. |
+| [EVRP-Capacitated](https://github.com/fernandesitalo/EVRP-Capacitated) | Capacitated electric vehicle routing with time windows: a tabu search in Java and a mixed-integer model in Python with Gurobi. |
 | [Master-Degree-UNICAMP](https://github.com/fernandesitalo/Master-Degree-UNICAMP) | Graduate coursework at UNICAMP in artificial intelligence and combinatorial optimization. |
-| [pesquisa-operacional-unicamp](https://github.com/fernandesitalo/pesquisa-operacional-unicamp) | Linear programming model in Python with Gurobi for a production and transportation planning problem. |
+| [operations-research-unicamp](https://github.com/fernandesitalo/operations-research-unicamp) | Linear programming model in Python with Gurobi for a production and transportation planning problem. |
 | [artificial-intelligence-unicamp](https://github.com/fernandesitalo/artificial-intelligence-unicamp) | Graduate artificial intelligence coursework at UNICAMP: informed and uninformed graph search. |
-| [Faculdade](https://github.com/fernandesitalo/Faculdade) | Undergraduate coursework at PUC Goiás: data structures, compilers, assembly, and course projects. |
+| [Undergraduate-Coursework](https://github.com/fernandesitalo/Undergraduate-Coursework) | Undergraduate coursework at PUC Goiás: data structures, compilers, assembly, and course projects. |
 
 ## Contact
 
