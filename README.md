@@ -1,6 +1,6 @@
 # Ítalo Fernandes Gonçalves
 
-Software Engineer and M.Sc. candidate in Computer Science at the University of Campinas (UNICAMP), with a B.Sc. in Computer Science from PUC Goiás.
+Software Engineer. M.Sc. in Computer Science at the University of Campinas (UNICAMP) and B.Sc. in Computer Science from PUC Goiás.
 
 My background combines a strong foundation in algorithms with research in combinatorial optimization and vehicle routing.
 
